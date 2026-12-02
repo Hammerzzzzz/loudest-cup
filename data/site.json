@@ -1,11 +1,11 @@
 {
- "generated": "16 November 2026",
+ "generated": "30 November 2026",
  "totals": {
-  "posts": 2309,
-  "window": 1459,
-  "matched": 144,
+  "posts": 2518,
+  "window": 1582,
+  "matched": 159,
   "cafes": 107,
-  "creators": 937,
+  "creators": 1016,
   "tags": 58,
   "guides": 59,
   "articles": 188
@@ -80,13 +80,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -3,
-    "d90": 0,
+    "d365": -7,
+    "d90": -1,
     "guidesTab": 0
    },
    "url": "https://www.instagram.com/triocoffee.ae/",
    "d365": {
-    "score": 50.7
+    "score": 49.1
    },
    "d90": {
     "score": 87.8
@@ -119,19 +119,19 @@
     "news": 1
    },
    "move": {
-    "d365": 2,
-    "d90": 0,
-    "guidesTab": 1
+    "d365": 0,
+    "d90": 3,
+    "guidesTab": 0
    },
    "url": "https://www.instagram.com/subkouae/",
    "d365": {
-    "score": 55.4
+    "score": 55.2
    },
    "d90": {
-    "score": 49.4
+    "score": 67.1
    },
    "guidesTab": {
-    "score": 10.7
+    "score": 10.8
    },
    "reviewsTab": null
   },
@@ -200,14 +200,14 @@
     "guide": 1
    },
    "move": {
-    "d365": -1,
-    "d90": 0,
+    "d365": 0,
+    "d90": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.instagram.com/foreverrosecafe/",
    "d365": {
-    "score": 75.2
+    "score": 74.0
    },
    "d90": {
     "score": 50.0
@@ -230,12 +230,12 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": -6,
+    "d365": -2,
     "d90": 0
    },
    "url": "https://www.instagram.com/casatasa.ae/",
    "d365": {
-    "score": 34.5
+    "score": 33.4
    },
    "d90": {
     "score": 99.7
@@ -291,19 +291,19 @@
     "news": 2
    },
    "move": {
-    "d365": -13,
-    "d90": 0,
+    "d365": 12,
+    "d90": 7,
     "guidesTab": 0
    },
    "url": "https://www.instagram.com/julith.coffee/",
    "d365": {
-    "score": 55.6
+    "score": 66.3
    },
    "d90": {
-    "score": 49.6
+    "score": 89.8
    },
    "guidesTab": {
-    "score": 40.2
+    "score": 40.4
    },
    "reviewsTab": null
   },
@@ -364,13 +364,13 @@
     "guide": 2
    },
    "move": {
-    "d365": -1,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.instagram.com/mazmicafe/",
    "d365": {
-    "score": 69.9
+    "score": 68.8
    },
    "d90": {
     "score": 0
@@ -405,13 +405,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -5,
-    "d90": 0,
+    "d365": -7,
+    "d90": -2,
     "guidesTab": 0
    },
    "url": "https://www.instagram.com/wave.ad/",
    "d365": {
-    "score": 45.4
+    "score": 44.2
    },
    "d90": {
     "score": 72.3
@@ -458,7 +458,7 @@
    },
    "url": "https://www.instagram.com/knotbakehouse/",
    "d365": {
-    "score": 56.3
+    "score": 55.4
    },
    "d90": {
     "score": 0
@@ -481,11 +481,11 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": -5
+    "d365": 0
    },
    "url": "https://www.instagram.com/offthestreetdxb/",
    "d365": {
-    "score": 31.3
+    "score": 30.4
    },
    "d90": {
     "score": 0
@@ -504,15 +504,15 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": 4,
-    "d90": "new"
+    "d365": 0,
+    "d90": 2
    },
    "url": "https://www.instagram.com/lunedubai/",
    "d365": {
-    "score": 36.5
+    "score": 37.5
    },
    "d90": {
-    "score": 50.7
+    "score": 73.1
    },
    "guidesTab": null,
    "reviewsTab": null
@@ -548,20 +548,20 @@
     "news": 1
    },
    "move": {
-    "d365": -4,
-    "d90": 1,
-    "guidesTab": -1,
+    "d365": 1,
+    "d90": -1,
+    "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.instagram.com/hampsteadbakeryandcafe/",
    "d365": {
-    "score": 53.4
+    "score": 54.1
    },
    "d90": {
-    "score": 49.3
+    "score": 50.0
    },
    "guidesTab": {
-    "score": 10.4
+    "score": 10.5
    },
    "reviewsTab": {
     "score": 66.0
@@ -590,18 +590,18 @@
     "news": 1
    },
    "move": {
-    "d365": -5,
+    "d365": 4,
     "guidesTab": 0
    },
    "url": "https://www.instagram.com/bishettebakery/",
    "d365": {
-    "score": 45.2
+    "score": 46.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 10.3
+    "score": 10.4
    },
    "reviewsTab": null
   },
@@ -628,18 +628,18 @@
     "news": 1
    },
    "move": {
-    "d365": -20,
-    "guidesTab": -2
+    "d365": 13,
+    "guidesTab": 3
    },
    "url": "https://www.instagram.com/caju_coffee_house/",
    "d365": {
-    "score": 36.3
+    "score": 41.6
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 10.1
+    "score": 10.2
    },
    "reviewsTab": null
   },
@@ -675,18 +675,18 @@
     "guide": 1
    },
    "move": {
-    "d365": -6,
-    "guidesTab": -1
+    "d365": -4,
+    "guidesTab": 0
    },
    "url": "https://www.instagram.com/saddledubai/",
    "d365": {
-    "score": 48.8
+    "score": 42.1
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 20.2
+    "score": 20.1
    },
    "reviewsTab": null
   },
@@ -701,12 +701,12 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": -2,
-    "d90": 1
+    "d365": 0,
+    "d90": -1
    },
    "url": "https://www.instagram.com/ona.dubai/",
    "d365": {
-    "score": 26.3
+    "score": 25.5
    },
    "d90": {
     "score": 45.7
@@ -725,12 +725,12 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": -3,
-    "d90": 1
+    "d365": -17,
+    "d90": -1
    },
    "url": "https://www.instagram.com/slacafe/",
    "d365": {
-    "score": 36.4
+    "score": 29.8
    },
    "d90": {
     "score": 30.1
@@ -761,18 +761,18 @@
     "guide": 1
    },
    "move": {
-    "d365": -7,
-    "guidesTab": 0
+    "d365": -26,
+    "guidesTab": -3
    },
    "url": "https://www.instagram.com/blume_dubai/",
    "d365": {
-    "score": 43.9
+    "score": 36.1
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 10.2
+    "score": 10.1
    },
    "reviewsTab": null
   },
@@ -869,13 +869,13 @@
    },
    "move": {
     "d365": 0,
-    "d90": 0,
+    "d90": -4,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.instagram.com/rawcoffeecompany/",
    "d365": {
-    "score": 77.2
+    "score": 76.1
    },
    "d90": {
     "score": 54.1
@@ -910,12 +910,12 @@
     "guide": 1
    },
    "move": {
-    "d365": -4,
-    "guidesTab": 1
+    "d365": -2,
+    "guidesTab": 0
    },
    "url": "https://www.instagram.com/enjoynala/",
    "d365": {
-    "score": 39.1
+    "score": 38.1
    },
    "d90": {
     "score": 0
@@ -948,16 +948,16 @@
     "news": 1
    },
    "move": {
-    "d365": -7,
-    "d90": 1,
-    "guidesTab": 1
+    "d365": -2,
+    "d90": -1,
+    "guidesTab": 0
    },
    "url": "https://www.instagram.com/oath.ae/",
    "d365": {
-    "score": 41.4
+    "score": 40.4
    },
    "d90": {
-    "score": 48.0
+    "score": 48.4
    },
    "guidesTab": {
     "score": 10.2
@@ -992,36 +992,36 @@
      "date": "2026-06-17"
     },
     {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/life/best-garden-cafes-in-dubai",
+     "date": "2024-09"
+    },
+    {
      "name": "The Boho Chica",
      "kind": "news",
      "title": "The Boho Chica",
      "url": "https://thebohochica.com/best-cafes-in-dubai/",
      "date": "2023-03"
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/life/best-garden-cafes-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 4
    },
    "move": {
-    "d365": 44,
-    "guidesTab": 3
+    "d365": 3,
+    "guidesTab": 2
    },
    "url": "https://www.google.com/maps/search/Seva+Dubai",
    "d365": {
-    "score": 49.6
+    "score": 50.0
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 31.1
+    "score": 34.1
    },
    "reviewsTab": null
   },
@@ -1072,6 +1072,13 @@
      "date": "undated"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "24 brilliant free things to do outdoors in Dubai",
@@ -1105,13 +1112,6 @@
      "title": "Mari and the City",
      "url": "https://mariandthecity.com/best-cafes-dubai/",
      "date": "2024-04"
-    },
-    {
-     "name": "Dubai Musts",
-     "kind": "news",
-     "title": "Dubai Musts",
-     "url": "https://dubaimusts.me/top-10-best-coffee-shops-in-dubai/",
-     "date": "2024-04"
     }
    ],
    "kinds": {
@@ -1120,19 +1120,19 @@
     "guide": 3
    },
    "move": {
-    "d365": 10,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Nightjar+Dubai",
    "d365": {
-    "score": 75.4
+    "score": 74.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 130.1
+    "score": 133.1
    },
    "reviewsTab": {
     "score": 66.9
@@ -1185,6 +1185,20 @@
      "date": "undated"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
+     "name": "Roasters App",
+     "kind": "news",
+     "title": "Roasters App",
+     "url": "https://www.roasters.app/city-guides/dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "Popular outdoor market, The Square returns this winter, and it’s here to stay",
@@ -1211,20 +1225,6 @@
      "title": "World of Mouth",
      "url": "https://worldofmouth.app/articles/best-cafes-in-dubai",
      "date": "2025-10"
-    },
-    {
-     "name": "The Huntr",
-     "kind": "guide",
-     "title": "The Huntr, 2025 openings so far",
-     "url": "https://thehuntr.com/guide/dubais-best-new-openings-of-2025-so-far-cafes-specialty-coffee-specialty-tea-and-matcha-places",
-     "date": "2025"
-    },
-    {
-     "name": "Dubai Musts",
-     "kind": "news",
-     "title": "Dubai Musts",
-     "url": "https://dubaimusts.me/top-10-best-coffee-shops-in-dubai/",
-     "date": "2024-04"
     }
    ],
    "kinds": {
@@ -1245,7 +1245,7 @@
     "score": 0
    },
    "guidesTab": {
-    "score": 130.0
+    "score": 136.0
    },
    "reviewsTab": {
     "score": 73.8
@@ -1345,13 +1345,13 @@
     "guide": 2
    },
    "move": {
-    "d365": 0,
-    "guidesTab": 0,
+    "d365": -1,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Tom+&+Serg+Dubai",
    "d365": {
-    "score": 63.1
+    "score": 62.5
    },
    "d90": {
     "score": 0
@@ -1397,6 +1397,13 @@
      "date": "undated"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "NearFar Magazine",
      "kind": "news",
      "title": "NearFar Magazine",
@@ -1437,13 +1444,6 @@
      "title": "Savoir Flair",
      "url": "https://www.savoirflair.com/article/dubai-coffee-shops/24165672-ace4-4c42-9fcc-c16dbaace599",
      "date": "2023-07"
-    },
-    {
-     "name": "Danni B in Dubai",
-     "kind": "news",
-     "title": "Danni B in Dubai",
-     "url": "https://dannibindubai.com/best-coffee-dubai/",
-     "date": "2023-05"
     }
    ],
    "kinds": {
@@ -1451,7 +1451,7 @@
     "guide": 3
    },
    "move": {
-    "d365": 1,
+    "d365": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
@@ -1463,7 +1463,7 @@
     "score": 0
    },
    "guidesTab": {
-    "score": 79.0
+    "score": 82.0
    },
    "reviewsTab": {
     "score": 79.3
@@ -1540,13 +1540,13 @@
     "guide": 2
    },
    "move": {
-    "d365": 0,
-    "guidesTab": 0,
+    "d365": -1,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Amongst+Few+Dubai",
    "d365": {
-    "score": 64.0
+    "score": 63.2
    },
    "d90": {
     "score": 0
@@ -1599,6 +1599,13 @@
      "date": "2026-09-04"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
+     "date": "2025-11"
+    },
+    {
      "name": "Mari and the City",
      "kind": "guide",
      "title": "Mari and the City",
@@ -1632,13 +1639,6 @@
      "title": "Time Out Dubai",
      "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
      "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
@@ -1646,19 +1646,19 @@
     "guide": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 0,
+    "guidesTab": 1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Arabian+Tea+House+Dubai",
    "d365": {
-    "score": 72.5
+    "score": 72.2
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 73.1
+    "score": 76.1
    },
    "reviewsTab": {
     "score": 93.3
@@ -1751,13 +1751,13 @@
     "guide": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 0,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Lulu+and+the+Beanstalk+Dubai",
    "d365": {
-    "score": 50.7
+    "score": 50.2
    },
    "d90": {
     "score": 0
@@ -1807,6 +1807,20 @@
      "date": "undated"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
+     "name": "Roasters App",
+     "kind": "news",
+     "title": "Roasters App",
+     "url": "https://www.roasters.app/city-guides/dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "NearFar Magazine",
      "kind": "news",
      "title": "NearFar Magazine",
@@ -1840,20 +1854,6 @@
      "title": "Dubai Musts",
      "url": "https://dubaimusts.me/top-10-best-coffee-shops-in-dubai/",
      "date": "2024-04"
-    },
-    {
-     "name": "Condé Nast Traveller ME",
-     "kind": "news",
-     "title": "Condé Nast Traveller ME",
-     "url": "https://www.cntravellerme.com/destination-dining/best-cafes-and-coffee-shops-in-dubai",
-     "date": "2023-07"
-    },
-    {
-     "name": "The Boho Chica",
-     "kind": "news",
-     "title": "The Boho Chica",
-     "url": "https://thebohochica.com/best-cafes-in-dubai/",
-     "date": "2023-03"
     }
    ],
    "kinds": {
@@ -1862,19 +1862,19 @@
     "guide": 2
    },
    "move": {
-    "d365": 0,
-    "guidesTab": 0,
+    "d365": -1,
+    "guidesTab": 1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/The+Grey+Dubai",
    "d365": {
-    "score": 64.6
+    "score": 64.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 110.0
+    "score": 116.0
    },
    "reviewsTab": {
     "score": 89.8
@@ -1925,12 +1925,12 @@
     "guide": 4
    },
    "move": {
-    "d365": 0,
+    "d365": -1,
     "guidesTab": 0
    },
    "url": "https://www.google.com/maps/search/Nette+Dubai",
    "d365": {
-    "score": 33.5
+    "score": 33.0
    },
    "d90": {
     "score": 0
@@ -2003,13 +2003,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -2,
+    "d365": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Kulture+House+Dubai",
    "d365": {
-    "score": 46.9
+    "score": 46.5
    },
    "d90": {
     "score": 0
@@ -2100,13 +2100,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": -2,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Boston+Lane+Dubai",
    "d365": {
-    "score": 48.3
+    "score": 47.8
    },
    "d90": {
     "score": 0
@@ -2195,7 +2195,7 @@
    },
    "url": "https://www.google.com/maps/search/Common+Grounds+Dubai",
    "d365": {
-    "score": 54.3
+    "score": 53.9
    },
    "d90": {
     "score": 0
@@ -2277,17 +2277,17 @@
     "guide": 1
    },
    "move": {
-    "d365": 0,
-    "d90": 1,
+    "d365": -2,
+    "d90": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/RX+Coffee+Apothecary+Dubai",
    "d365": {
-    "score": 62.5
+    "score": 61.8
    },
    "d90": {
-    "score": 45.6
+    "score": 45.7
    },
    "guidesTab": {
     "score": 45.1
@@ -2331,7 +2331,7 @@
    },
    "url": "https://www.google.com/maps/search/Of+the+Earth+Dubai",
    "d365": {
-    "score": 23.8
+    "score": 23.4
    },
    "d90": {
     "score": 0
@@ -2412,13 +2412,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -2,
+    "d365": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/One+Life+Dubai",
    "d365": {
-    "score": 49.3
+    "score": 48.9
    },
    "d90": {
     "score": 0
@@ -2462,13 +2462,13 @@
     "news": 1
    },
    "move": {
-    "d365": -3,
-    "d90": 1,
+    "d365": -1,
+    "d90": -1,
     "guidesTab": 0
    },
    "url": "https://www.instagram.com/themeldconcept/",
    "d365": {
-    "score": 33.3
+    "score": 32.4
    },
    "d90": {
     "score": 30.1
@@ -2548,13 +2548,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -1,
+    "d365": -2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Mokha+1450+Dubai",
    "d365": {
-    "score": 48.1
+    "score": 47.7
    },
    "d90": {
     "score": 0
@@ -2637,13 +2637,13 @@
     "guide": 1
    },
    "move": {
-    "d365": -2,
+    "d365": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Splendour+Fields+Dubai",
    "d365": {
-    "score": 50.5
+    "score": 50.0
    },
    "d90": {
     "score": 0
@@ -2679,6 +2679,13 @@
     "What's On"
    ],
    "sources": [
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
     {
      "name": "What's On",
      "kind": "news",
@@ -2727,13 +2734,6 @@
      "title": "Travel Taste Discover",
      "url": "https://www.traveltastediscover.com/best-cafes-and-coffee-shops-dubai/",
      "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
@@ -2743,19 +2743,19 @@
     "guide": 1
    },
    "move": {
-    "d365": -1,
+    "d365": 1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Brunch+and+Cake+Dubai",
    "d365": {
-    "score": 76.2
+    "score": 75.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 65.2
+    "score": 68.2
    },
    "reviewsTab": {
     "score": 89.8
@@ -2795,6 +2795,13 @@
      "title": "Platinumlist",
      "url": "https://platinumlist.net/guide/best-cafes-and-coffee-shops-in-dubai/",
      "date": "undated"
+    },
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
     },
     {
      "name": "What's On",
@@ -2837,13 +2844,6 @@
      "title": "Benable",
      "url": "https://benable.com/jojo21/dubai-s-20-best-coffee-shops-from-artisan-roasts-to-unique-cafe-experiences-f7",
      "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
@@ -2852,20 +2852,20 @@
     "guide": 2
    },
    "move": {
-    "d365": 1,
-    "d90": 0,
+    "d365": -1,
+    "d90": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.instagram.com/lanenacoffee/",
    "d365": {
-    "score": 76.4
+    "score": 75.5
    },
    "d90": {
     "score": 77.8
    },
    "guidesTab": {
-    "score": 82.4
+    "score": 85.4
    },
    "reviewsTab": {
     "score": 58.9
@@ -2901,6 +2901,20 @@
     "World of Mouth"
    ],
    "sources": [
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
+     "name": "Roasters App",
+     "kind": "news",
+     "title": "Roasters App",
+     "url": "https://www.roasters.app/city-guides/dubai",
+     "date": "2026-11"
+    },
     {
      "name": "NearFar Magazine",
      "kind": "news",
@@ -2942,20 +2956,6 @@
      "title": "Dubai Local",
      "url": "https://blog.dubailocal.ae/top-10-coffee-shops-you-must-check-out-in-dubai/",
      "date": "2023-08"
-    },
-    {
-     "name": "The Boho Chica",
-     "kind": "news",
-     "title": "The Boho Chica",
-     "url": "https://thebohochica.com/best-cafes-in-dubai/",
-     "date": "2023-03"
-    },
-    {
-     "name": "Travel Saga",
-     "kind": "news",
-     "title": "Travel Saga",
-     "url": "https://travelsaga.com/the-best-coffee-shops-in-dubai/",
-     "date": "2023-03"
     }
    ],
    "kinds": {
@@ -2963,19 +2963,19 @@
     "guide": 3
    },
    "move": {
-    "d365": 0,
+    "d365": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/The+Sum+Of+Us+Dubai",
    "d365": {
-    "score": 61.3
+    "score": 61.4
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 113.0
+    "score": 119.0
    },
    "reviewsTab": {
     "score": 77.6
@@ -3060,12 +3060,12 @@
    },
    "move": {
     "d365": -2,
-    "guidesTab": 0,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Nomad+Day+Bar+Dubai",
    "d365": {
-    "score": 49.8
+    "score": 49.4
    },
    "d90": {
     "score": 0
@@ -3107,18 +3107,18 @@
     "news": 1
    },
    "move": {
-    "d365": 27,
-    "guidesTab": 1
+    "d365": -2,
+    "guidesTab": 0
    },
    "url": "https://www.google.com/maps/search/Lazy+Cat+Dubai",
    "d365": {
-    "score": 47.4
+    "score": 40.7
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 20.2
+    "score": 20.1
    },
    "reviewsTab": null
   },
@@ -3160,12 +3160,12 @@
     "guide": 2
    },
    "move": {
-    "d365": -2,
+    "d365": 0,
     "guidesTab": 0
    },
    "url": "https://www.google.com/maps/search/21grams+Dubai",
    "d365": {
-    "score": 28.3
+    "score": 27.9
    },
    "d90": {
     "score": 0
@@ -3262,13 +3262,13 @@
     "guide": 2
    },
    "move": {
-    "d365": 0,
+    "d365": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Stomping+Grounds+Dubai",
    "d365": {
-    "score": 58.5
+    "score": 58.0
    },
    "d90": {
     "score": 0
@@ -3318,13 +3318,13 @@
     "award": 1
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 0,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Cypher+Urban+Roastery+Dubai",
    "d365": {
-    "score": 36.1
+    "score": 35.8
    },
    "d90": {
     "score": 0
@@ -3390,13 +3390,13 @@
     "guide": 1
    },
    "move": {
-    "d365": 21,
+    "d365": -2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/BRIX+Café+Dubai",
    "d365": {
-    "score": 60.5
+    "score": 59.8
    },
    "d90": {
     "score": 0
@@ -3436,6 +3436,13 @@
      "date": "2025-05-28"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-afternoon-teas-in-dubai",
+     "date": "2024-07"
+    },
+    {
      "name": "Savoir Flair",
      "kind": "news",
      "title": "Savoir Flair",
@@ -3448,33 +3455,26 @@
      "title": "The Gaggler",
      "url": "https://thegaggler.com/the-best-birthday-cakes-in-dubai/",
      "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-afternoon-teas-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 4
    },
    "move": {
-    "d365": 0,
-    "d90": 0,
-    "guidesTab": 0,
+    "d365": -1,
+    "d90": -4,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Saya+Café+Dubai",
    "d365": {
-    "score": 59.2
+    "score": 59.6
    },
    "d90": {
-    "score": 55.2
+    "score": 55.4
    },
    "guidesTab": {
-    "score": 31.1
+    "score": 34.1
    },
    "reviewsTab": {
     "score": 79.4
@@ -3542,13 +3542,13 @@
     "news": 4
    },
    "move": {
-    "d365": 8,
-    "guidesTab": 0,
+    "d365": -1,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/Boon+Coffee+Dubai",
    "d365": {
-    "score": 52.6
+    "score": 51.9
    },
    "d90": {
     "score": 0
@@ -3622,19 +3622,19 @@
     "guide": 1
    },
    "move": {
-    "d365": 0,
+    "d365": 18,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "url": "https://www.google.com/maps/search/%+Arabica+Dubai",
    "d365": {
-    "score": 45.9
+    "score": 51.9
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 38.0
+    "score": 38.1
    },
    "reviewsTab": {
     "score": 73.8
@@ -3696,11 +3696,11 @@
    },
    "move": {
     "d365": -1,
-    "guidesTab": 0,
+    "guidesTab": -6,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 41.9
+    "score": 41.6
    },
    "d90": {
     "score": 0
@@ -3774,12 +3774,12 @@
     "news": 5
    },
    "move": {
-    "d365": -2,
+    "d365": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.7
+    "score": 43.3
    },
    "d90": {
     "score": 0
@@ -3846,12 +3846,12 @@
     "news": 5
    },
    "move": {
-    "d365": -1,
+    "d365": -2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 45.0
+    "score": 44.7
    },
    "d90": {
     "score": 0
@@ -3894,12 +3894,12 @@
     "news": 2
    },
    "move": {
-    "d365": -1,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 35.9
+    "score": 35.7
    },
    "d90": {
     "score": 0
@@ -3951,12 +3951,12 @@
     "news": 4
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": -2,
+    "guidesTab": -2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 44.7
+    "score": 44.4
    },
    "d90": {
     "score": 0
@@ -3994,6 +3994,20 @@
    ],
    "sources": [
     {
+     "name": "Roasters App",
+     "kind": "news",
+     "title": "Roasters App",
+     "url": "https://www.roasters.app/city-guides/dubai",
+     "date": "2026-11"
+    },
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "Dubai Local",
      "kind": "news",
      "title": "Dubai Local",
@@ -4022,24 +4036,10 @@
      "date": "2022-08"
     },
     {
-     "name": "Roasters App",
-     "kind": "news",
-     "title": "Roasters App",
-     "url": "https://www.roasters.app/city-guides/dubai",
-     "date": ""
-    },
-    {
      "name": "Travel Taste Discover",
      "kind": "news",
      "title": "Travel Taste Discover",
      "url": "https://www.traveltastediscover.com/best-cafes-and-coffee-shops-dubai/",
-     "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
      "date": ""
     }
    ],
@@ -4047,18 +4047,18 @@
     "news": 8
    },
    "move": {
-    "d365": -2,
-    "guidesTab": 0,
+    "d365": 0,
+    "guidesTab": 1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 49.0
+    "score": 49.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 56.0
+    "score": 62.0
    },
    "reviewsTab": {
     "score": 67.9
@@ -4101,7 +4101,7 @@
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.2
+    "score": 42.9
    },
    "d90": {
     "score": 0
@@ -4168,12 +4168,12 @@
     "news": 5
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": -2,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 42.2
+    "score": 41.9
    },
    "d90": {
     "score": 0
@@ -4249,12 +4249,12 @@
     "news": 7
    },
    "move": {
-    "d365": 0,
+    "d365": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 46.1
+    "score": 45.7
    },
    "d90": {
     "score": 0
@@ -4321,11 +4321,11 @@
    },
    "move": {
     "d365": -2,
-    "guidesTab": -1,
+    "guidesTab": -3,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 45.2
+    "score": 44.8
    },
    "d90": {
     "score": 0
@@ -4391,12 +4391,12 @@
     "news": 4
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 1,
+    "guidesTab": -3,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 41.5
+    "score": 41.2
    },
    "d90": {
     "score": 0
@@ -4452,7 +4452,7 @@
     "reviewsTab": 0
    },
    "d365": {
-    "score": 39.2
+    "score": 38.9
    },
    "d90": {
     "score": 0
@@ -4486,6 +4486,13 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "NearFar Magazine",
      "kind": "news",
      "title": "NearFar Magazine",
@@ -4498,31 +4505,24 @@
      "title": "Albert Review",
      "url": "https://albertreview.com.au/travel/best-cafes-coffee-shops-dubai/",
      "date": "2024-03"
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 4
    },
    "move": {
-    "d365": -2,
-    "guidesTab": 0,
+    "d365": 5,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 42.8
+    "score": 43.4
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 34.0
+    "score": 37.0
    },
    "reviewsTab": {
     "score": 67.7
@@ -4553,6 +4553,13 @@
     "What's On"
    ],
    "sources": [
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
     {
      "name": "Albert Review",
      "kind": "news",
@@ -4594,30 +4601,23 @@
      "title": "Gulf News",
      "url": "https://gulfnews.com/going-out/30-best-corner-coffee-shops-in-dubai-1.2218316",
      "date": "2021-03"
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 8
    },
    "move": {
-    "d365": -2,
-    "guidesTab": 0
+    "d365": 0,
+    "guidesTab": 2
    },
    "d365": {
-    "score": 42.6
+    "score": 42.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 53.0
+    "score": 56.0
    },
    "reviewsTab": null
   },
@@ -4643,6 +4643,13 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "Dubai Musts",
      "kind": "news",
      "title": "Dubai Musts",
@@ -4657,13 +4664,6 @@
      "date": "2023-07"
     },
     {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
-    },
-    {
      "name": "Travel Taste Discover",
      "kind": "news",
      "title": "Travel Taste Discover",
@@ -4675,18 +4675,18 @@
     "news": 4
    },
    "move": {
-    "d365": -1,
-    "guidesTab": -1,
+    "d365": 0,
+    "guidesTab": 3,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 48.3
+    "score": 49.0
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 31.0
+    "score": 34.0
    },
    "reviewsTab": {
     "score": 89.8
@@ -4747,11 +4747,11 @@
    },
    "move": {
     "d365": 0,
-    "guidesTab": 0,
+    "guidesTab": -2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 39.5
+    "score": 39.2
    },
    "d90": {
     "score": 0
@@ -4781,7 +4781,7 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": 1,
+    "d365": 0,
     "reviewsTab": 0
    },
    "d365": {
@@ -4886,18 +4886,19 @@
     "news": 1
    },
    "move": {
-    "d365": 39,
-    "guidesTab": 3,
+    "d365": 14,
+    "d90": "new",
+    "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.3
+    "score": 46.7
    },
    "d90": {
-    "score": 0
+    "score": 56.3
    },
    "guidesTab": {
-    "score": 7.1
+    "score": 7.2
    },
    "reviewsTab": {
     "score": 66.4
@@ -4933,12 +4934,12 @@
     "news": 1
    },
    "move": {
-    "d365": -1,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 27.5
+    "score": 27.3
    },
    "d90": {
     "score": 0
@@ -4988,12 +4989,12 @@
     "news": 2
    },
    "move": {
-    "d365": -1,
+    "d365": 2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 34.5
+    "score": 34.3
    },
    "d90": {
     "score": 0
@@ -5029,25 +5030,25 @@
      "kind": "news",
      "title": "Cosmopolitan ME",
      "url": "https://www.cosmopolitanme.com/life/best-garden-cafes-in-dubai",
-     "date": ""
+     "date": "2024-09"
     }
    ],
    "kinds": {
     "news": 2
    },
    "move": {
-    "d365": 0,
-    "guidesTab": 0,
+    "d365": 4,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 35.0
+    "score": 36.5
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 14.0
+    "score": 17.0
    },
    "reviewsTab": {
     "score": 72.3
@@ -5091,12 +5092,12 @@
     "news": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": -4,
+    "guidesTab": -2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 44.0
+    "score": 43.8
    },
    "d90": {
     "score": 0
@@ -5138,12 +5139,12 @@
     "news": 1
    },
    "move": {
-    "d365": -1,
+    "d365": 1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 38.4
+    "score": 38.3
    },
    "d90": {
     "score": 0
@@ -5193,12 +5194,12 @@
     "news": 2
    },
    "move": {
-    "d365": -1,
+    "d365": 2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 34.2
+    "score": 34.0
    },
    "d90": {
     "score": 0
@@ -5230,36 +5231,36 @@
    ],
    "sources": [
     {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/life/best-garden-cafes-in-dubai",
+     "date": "2024-09"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "What's On",
      "url": "https://whatson.ae/2022/01/8-of-the-most-idyllic-garden-cafes-to-relax-in-this-week/",
      "date": "2023-03"
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/life/best-garden-cafes-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 10,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 42.2
+    "score": 43.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 14.0
+    "score": 17.0
    },
    "reviewsTab": {
     "score": 96.5
@@ -5295,12 +5296,12 @@
     "news": 1
    },
    "move": {
-    "d365": 0,
+    "d365": 1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 34.9
+    "score": 34.8
    },
    "d90": {
     "score": 0
@@ -5342,12 +5343,12 @@
     "news": 1
    },
    "move": {
-    "d365": -2,
-    "guidesTab": -1,
+    "d365": 0,
+    "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 28.6
+    "score": 28.4
    },
    "d90": {
     "score": 0
@@ -5405,12 +5406,12 @@
     "news": 3
    },
    "move": {
-    "d365": -2,
-    "guidesTab": 0,
+    "d365": -4,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.5
+    "score": 43.2
    },
    "d90": {
     "score": 0
@@ -5444,6 +5445,20 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
+     "date": "2025-11"
+    },
+    {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
+     "date": "2024-12"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "What's On",
@@ -5451,24 +5466,10 @@
      "date": "2023-10"
     },
     {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
-     "date": ""
-    },
-    {
      "name": "Time Out Dubai",
      "kind": "news",
      "title": "Time Out Dubai",
      "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
-     "date": ""
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
      "date": ""
     }
    ],
@@ -5476,18 +5477,18 @@
     "news": 4
    },
    "move": {
-    "d365": -2,
-    "guidesTab": 0,
+    "d365": 6,
+    "guidesTab": 7,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 47.2
+    "score": 49.1
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 28.0
+    "score": 34.0
    },
    "reviewsTab": {
     "score": 89.9
@@ -5515,6 +5516,13 @@
    ],
    "sources": [
     {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
+     "date": "2024-12"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "What's On",
@@ -5534,31 +5542,24 @@
      "title": "Time Out Dubai",
      "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
      "date": ""
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 4
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 3,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 44.4
+    "score": 45.2
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 28.0
+    "score": 31.0
    },
    "reviewsTab": {
     "score": 80.4
@@ -5585,6 +5586,13 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
+     "date": "2025-11"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "What's On",
@@ -5597,31 +5605,24 @@
      "title": "Condé Nast Traveller ME",
      "url": "https://www.cntravellerme.com/destination-dining/3486-13-of-the-best-breakfast-spots-in-dubai",
      "date": "2023-07"
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-breakfast-spots-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 3
    },
    "move": {
-    "d365": -1,
+    "d365": 4,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 44.1
+    "score": 45.2
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 21.0
+    "score": 24.0
    },
    "reviewsTab": {
     "score": 89.8
@@ -5656,6 +5657,13 @@
      "date": "2025-10"
     },
     {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
+     "date": "2024-12"
+    },
+    {
      "name": "What's On",
      "kind": "news",
      "title": "What's On",
@@ -5668,31 +5676,24 @@
      "title": "Time Out Dubai",
      "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
      "date": ""
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 4
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 5,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 42.3
+    "score": 43.0
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 31.0
+    "score": 34.0
    },
    "reviewsTab": {
     "score": 69.7
@@ -5726,17 +5727,17 @@
      "date": "2025-10"
     },
     {
-     "name": "Time Out Dubai",
-     "kind": "news",
-     "title": "Time Out Dubai",
-     "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
-     "date": ""
-    },
-    {
      "name": "Cosmopolitan ME",
      "kind": "news",
      "title": "Cosmopolitan ME",
      "url": "https://www.cosmopolitanme.com/food/cool-breakfast-spots-around-dubai",
+     "date": "2024-12"
+    },
+    {
+     "name": "Time Out Dubai",
+     "kind": "news",
+     "title": "Time Out Dubai",
+     "url": "https://www.timeoutdubai.com/news/best-breakfast-in-dubai",
      "date": ""
     }
    ],
@@ -5745,17 +5746,17 @@
    },
    "move": {
     "d365": 1,
-    "guidesTab": 0,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 37.1
+    "score": 38.1
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 24.0
+    "score": 27.0
    },
    "reviewsTab": {
     "score": 62.0
@@ -5799,12 +5800,12 @@
     "news": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 0,
+    "guidesTab": -3,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 32.5
+    "score": 32.3
    },
    "d90": {
     "score": 0
@@ -5867,7 +5868,7 @@
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.5
+    "score": 43.3
    },
    "d90": {
     "score": 0
@@ -5926,11 +5927,11 @@
    },
    "move": {
     "d365": 0,
-    "guidesTab": 0,
+    "guidesTab": -1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 39.3
+    "score": 39.0
    },
    "d90": {
     "score": 0
@@ -5972,12 +5973,12 @@
     "news": 1
    },
    "move": {
-    "d365": -1,
-    "guidesTab": -1,
+    "d365": 0,
+    "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 27.6
+    "score": 27.5
    },
    "d90": {
     "score": 0
@@ -6051,12 +6052,12 @@
     "news": 5
    },
    "move": {
-    "d365": -2,
+    "d365": -3,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 48.7
+    "score": 48.3
    },
    "d90": {
     "score": 0
@@ -6110,6 +6111,13 @@
      "date": "2025-10"
     },
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-bakeries-in-dubai",
+     "date": "2025-07"
+    },
+    {
      "name": "UAE Stories",
      "kind": "news",
      "title": "UAE Stories",
@@ -6143,20 +6151,13 @@
      "title": "The Huntr",
      "url": "https://thehuntr.com/guide/the-definitive-guide-to-the-best-bakeries-in-dubai",
      "date": ""
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-bakeries-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 10
    },
    "move": {
-    "d365": -1,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
@@ -6167,7 +6168,7 @@
     "score": 0
    },
    "guidesTab": {
-    "score": 79.0
+    "score": 82.0
    },
    "reviewsTab": {
     "score": 73.0
@@ -6198,6 +6199,13 @@
     "What's On"
    ],
    "sources": [
+    {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-bakeries-in-dubai",
+     "date": "2025-07"
+    },
     {
      "name": "The Luxe Diary",
      "kind": "news",
@@ -6234,13 +6242,6 @@
      "date": "2023-05"
     },
     {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-bakeries-in-dubai",
-     "date": ""
-    },
-    {
      "name": "Gault&Millau UAE",
      "kind": "news",
      "title": "Gault&Millau UAE",
@@ -6257,13 +6258,13 @@
     "reviewsTab": 0
    },
    "d365": {
-    "score": 59.9
+    "score": 60.0
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 68.0
+    "score": 71.0
    },
    "reviewsTab": {
     "score": 96.0
@@ -6360,7 +6361,7 @@
     "reviewsTab": 0
    },
    "d365": {
-    "score": 49.4
+    "score": 49.0
    },
    "d90": {
     "score": 0
@@ -6426,12 +6427,12 @@
     "news": 4
    },
    "move": {
-    "d365": 0,
-    "guidesTab": 0,
+    "d365": -3,
+    "guidesTab": -4,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 46.4
+    "score": 46.1
    },
    "d90": {
     "score": 0
@@ -6473,12 +6474,12 @@
     "news": 1
    },
    "move": {
-    "d365": -2,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 29.6
+    "score": 29.5
    },
    "d90": {
     "score": 0
@@ -6521,20 +6522,20 @@
      "kind": "news",
      "title": "Harper's Bazaar Arabia",
      "url": "https://www.harpersbazaararabia.com/culture/dining/best-cakes-in-dubai",
-     "date": ""
+     "date": "2023-11"
     }
    ],
    "kinds": {
     "news": 2
    },
    "move": {
-    "d365": -2,
-    "d90": 1,
+    "d365": -1,
+    "d90": -1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 52.3
+    "score": 51.7
    },
    "d90": {
     "score": 46.6
@@ -6607,18 +6608,18 @@
      "date": "2026-06"
     },
     {
+     "name": "Cosmopolitan ME",
+     "kind": "news",
+     "title": "Cosmopolitan ME",
+     "url": "https://www.cosmopolitanme.com/food/best-places-for-afternoon-tea-in-the-uae",
+     "date": "2025-07"
+    },
+    {
      "name": "Savoir Flair",
      "kind": "news",
      "title": "Savoir Flair",
      "url": "https://www.savoirflair.com/article/best-afternoon-teas-in-dubai/1c616702-47e0-4a50-960f-31a6545dd3a3",
      "date": "2023-07"
-    },
-    {
-     "name": "Cosmopolitan ME",
-     "kind": "news",
-     "title": "Cosmopolitan ME",
-     "url": "https://www.cosmopolitanme.com/food/best-places-for-afternoon-tea-in-the-uae",
-     "date": ""
     },
     {
      "name": "Travel Taste Discover",
@@ -6632,18 +6633,18 @@
     "news": 4
    },
    "move": {
-    "d365": -3,
-    "guidesTab": -1,
+    "d365": 6,
+    "guidesTab": 2,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 43.1
+    "score": 43.8
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 31.0
+    "score": 34.0
    },
    "reviewsTab": {
     "score": 72.4
@@ -6667,11 +6668,11 @@
    "sources": [],
    "kinds": {},
    "move": {
-    "d365": 12,
+    "d365": 1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 33.0
+    "score": 32.7
    },
    "d90": {
     "score": 0
@@ -6701,36 +6702,36 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "Latest News Dubai",
      "kind": "news",
      "title": "Latest News Dubai",
      "url": "https://latestnewsdubai.com/coffee-shops-and-roasters-in-dubai/",
      "date": "2022-06"
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 8,
+    "guidesTab": 1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 32.0
+    "score": 33.5
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 14.0
+    "score": 17.0
    },
    "reviewsTab": {
     "score": 62.4
@@ -6756,36 +6757,36 @@
    ],
    "sources": [
     {
+     "name": "Harper's Bazaar Arabia",
+     "kind": "news",
+     "title": "Harper's Bazaar Arabia",
+     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
+     "date": "2026-11"
+    },
+    {
      "name": "Latest News Dubai",
      "kind": "news",
      "title": "Latest News Dubai",
      "url": "https://latestnewsdubai.com/coffee-shops-and-roasters-in-dubai/",
      "date": "2022-06"
-    },
-    {
-     "name": "Harper's Bazaar Arabia",
-     "kind": "news",
-     "title": "Harper's Bazaar Arabia",
-     "url": "https://www.harpersbazaararabia.com/culture/dining/best-coffee-shops-in-dubai",
-     "date": ""
     }
    ],
    "kinds": {
     "news": 2
    },
    "move": {
-    "d365": -1,
-    "guidesTab": 0,
+    "d365": 7,
+    "guidesTab": 1,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 41.0
+    "score": 42.6
    },
    "d90": {
     "score": 0
    },
    "guidesTab": {
-    "score": 14.0
+    "score": 17.0
    },
    "reviewsTab": {
     "score": 92.5
@@ -6853,12 +6854,12 @@
     "news": 1
    },
    "move": {
-    "d365": 0,
+    "d365": 1,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 33.3
+    "score": 33.2
    },
    "d90": {
     "score": 0
@@ -6900,12 +6901,12 @@
     "news": 1
    },
    "move": {
-    "d365": -2,
+    "d365": 0,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 29.7
+    "score": 29.6
    },
    "d90": {
     "score": 0
@@ -6947,12 +6948,12 @@
     "news": 1
    },
    "move": {
-    "d365": -2,
+    "d365": 2,
     "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 30.7
+    "score": 30.5
    },
    "d90": {
     "score": 0
@@ -6994,12 +6995,12 @@
     "news": 1
    },
    "move": {
-    "d365": -1,
-    "guidesTab": -1,
+    "d365": 0,
+    "guidesTab": 0,
     "reviewsTab": 0
    },
    "d365": {
-    "score": 32.3
+    "score": 32.2
    },
    "d90": {
     "score": 0
@@ -7012,62 +7013,70 @@
    }
   }
  ],
- "moveNote": "Compared with 9 November 2026",
+ "moveNote": "Compared with 23 November 2026",
  "tags": [
   [
    "dubaifood",
-   137
-  ],
-  [
-   "dubaifoodie",
-   108
+   140
   ],
   [
    "dubaicafe",
-   106
+   112
   ],
   [
-   "dubaieats",
-   103
+   "dubaifoodie",
+   104
   ],
   [
    "dubaifoodies",
-   95
+   101
+  ],
+  [
+   "dubaieats",
+   100
   ],
   [
    "dubaicoffee",
-   70
+   73
   ],
   [
    "dubairestaurants",
-   67
+   66
   ],
   [
    "downtowndubai",
    64
   ],
   [
-   "dubaicafes",
-   53
+   "cafe",
+   50
   ],
   [
    "palmjumeirah",
    50
   ],
   [
-   "cafe",
-   45
+   "dubaicafes",
+   49
+  ],
+  [
+   "dubaimarina",
+   48
   ],
   [
    "burjkhalifa",
-   43
+   46
+  ],
+  [
+   "coffee",
+   44
   ],
   [
    "businessbay",
    41
   ],
   [
-   "dubaimarina",
+   "newindubai",
    40
   ],
   [
@@ -7075,27 +7084,23 @@
    37
   ],
   [
-   "newindubai",
-   37
-  ],
-  [
-   "coffee",
-   35
+   "jbr",
+   31
   ],
   [
    "dubaireels",
-   34
+   30
   ],
   [
    "dubailifestyle",
-   29
-  ],
-  [
-   "dubairestaurant",
    26
   ],
   [
-   "dubaicreekharbour",
+   "dubairestaurant",
+   25
+  ],
+  [
+   "jumeirah",
    25
   ],
   [
@@ -7103,12 +7108,8 @@
    24
   ],
   [
-   "jumeirah",
+   "dubaicreekharbour",
    24
-  ],
-  [
-   "jbr",
-   23
   ]
  ],
  "tabLabels": {
@@ -7123,7 +7124,7 @@
   "guidesTab": "Ranked by independent recommendations, with newer articles counting for more",
   "reviewsTab": "Google and Tripadvisor combined, minimum 100 reviews"
  },
- "tagNote": "The most-used tags across 1,459 Dubai posts from the past 12 months, with how many posts used each.",
+ "tagNote": "The most-used tags across 1,582 Dubai posts from the past 12 months, with how many posts used each.",
  "method": [
   {
    "weight": "40%",
@@ -7151,7 +7152,7 @@
    "text": "How many places a cafe has risen or fallen since the last update."
   }
  ],
- "limits": "<strong>How far to trust this.</strong> It combines 87 cafes' Google and Tripadvisor ratings, 188 articles from 59 publishers and 1,459 public Instagram posts. Ratings come from Wanderlog's copies and may be months old. 20 newer cafes have no review data yet and are scored on their other signals. Older cafes have had longer to collect reviews and mentions, so the Trending tab is the better guide to what's new. TikTok, Reddit and private community groups aren't included, and shares and saves aren't public.",
+ "limits": "<strong>How far to trust this.</strong> It combines 87 cafes' Google and Tripadvisor ratings, 188 articles from 59 publishers and 1,582 public Instagram posts. Ratings come from Wanderlog's copies and may be months old. 20 newer cafes have no review data yet and are scored on their other signals. Older cafes have had longer to collect reviews and mentions, so the Trending tab is the better guide to what's new. TikTok, Reddit and private community groups aren't included, and shares and saves aren't public.",
  "sourcesHtml": "Guides used: <a href=\"https://www.adameshandbook.com\" target=\"_blank\" rel=\"noopener\">Adam's Handbook</a> · <a href=\"https://www.ahlanlive.com\" target=\"_blank\" rel=\"noopener\">Ahlan</a> · <a href=\"https://albertreview.com.au\" target=\"_blank\" rel=\"noopener\">Albert Review</a> · <a href=\"https://www.arabiers.com\" target=\"_blank\" rel=\"noopener\">Arabiers</a> · <a href=\"https://artandthensome.com\" target=\"_blank\" rel=\"noopener\">Art and Then Some</a> · <a href=\"https://www.bbcgoodfoodme.com\" target=\"_blank\" rel=\"noopener\">BBC Good Food ME</a> · <a href=\"https://benable.com/jojo21/dubai-s-20-best-coffee-shops-from-artisan-roasts-to-unique-cafe-experiences-f7\" target=\"_blank\" rel=\"noopener\">Benable</a> · <a href=\"https://www.bestinhood.com\" target=\"_blank\" rel=\"noopener\">Bestinhood</a> · <a href=\"https://www.cntravellerme.com\" target=\"_blank\" rel=\"noopener\">Condé Nast Traveller ME</a> · <a href=\"https://www.cosmopolitanme.com\" target=\"_blank\" rel=\"noopener\">Cosmopolitan ME</a> · <a href=\"https://curlytales.com\" target=\"_blank\" rel=\"noopener\">Curly Tales</a> · <a href=\"https://dannibindubai.com/?p=2847\" target=\"_blank\" rel=\"noopener\">Danni B in Dubai</a> · <a href=\"https://blog.dubailocal.ae\" target=\"_blank\" rel=\"noopener\">Dubai Local</a> · <a href=\"https://dubaimusts.me\" target=\"_blank\" rel=\"noopener\">Dubai Musts</a> · <a href=\"https://dubai-on.com\" target=\"_blank\" rel=\"noopener\">Dubai On</a> · <a href=\"https://www.dubaisbest.com\" target=\"_blank\" rel=\"noopener\">Dubai's Best</a> · <a href=\"https://dubaiofw.com\" target=\"_blank\" rel=\"noopener\">Dubaiofw</a> · <a href=\"https://eatgosee.com\" target=\"_blank\" rel=\"noopener\">Eatgosee</a> · <a href=\"https://www.factmagazines.com\" target=\"_blank\" rel=\"noopener\">FACT</a> · <a href=\"https://fltrmagazine.com\" target=\"_blank\" rel=\"noopener\">FLTR Magazine</a> · <a href=\"https://www.gqmiddleeast.com\" target=\"_blank\" rel=\"noopener\">GQ Middle East</a> · <a href=\"https://www.gaultmillauae.com\" target=\"_blank\" rel=\"noopener\">Gault&Millau UAE</a> · <a href=\"https://graziamagazine.com\" target=\"_blank\" rel=\"noopener\">Grazia Middle East</a> · <a href=\"https://gulfnews.com\" target=\"_blank\" rel=\"noopener\">Gulf News</a> · <a href=\"https://www.harpersbazaararabia.com\" target=\"_blank\" rel=\"noopener\">Harper's Bazaar Arabia</a> · <a href=\"https://focus.hidubai.com\" target=\"_blank\" rel=\"noopener\">Hi Dubai</a> · <a href=\"https://hungrito.com\" target=\"_blank\" rel=\"noopener\">Hungrito</a> · <a href=\"https://hungryoungwoman.com\" target=\"_blank\" rel=\"noopener\">Hungryoungwoman</a> · <a href=\"https://www.jdeedmagazine.com\" target=\"_blank\" rel=\"noopener\">Jdeed</a> · <a href=\"https://latestnewsdubai.com\" target=\"_blank\" rel=\"noopener\">Latest News Dubai</a> · <a href=\"https://lituae.com\" target=\"_blank\" rel=\"noopener\">Lituae</a> · <a href=\"https://lovin.co/dubai/en/latest/best-matcha-in-dubai/\" target=\"_blank\" rel=\"noopener\">Lovin Dubai</a> · <a href=\"https://mala.ae\" target=\"_blank\" rel=\"noopener\">Mala</a> · <a href=\"https://mariandthecity.com/best-cafes-dubai/\" target=\"_blank\" rel=\"noopener\">Mari and the City</a> · <a href=\"https://menupages.ae\" target=\"_blank\" rel=\"noopener\">Menu Pages</a> · <a href=\"https://nearfarmag.com\" target=\"_blank\" rel=\"noopener\">NearFar Magazine</a> · <a href=\"https://placestovisitsindubai.com\" target=\"_blank\" rel=\"noopener\">Placestovisitsindubai</a> · <a href=\"https://platinumlist.net/guide/best-cafes-and-coffee-shops-in-dubai/\" target=\"_blank\" rel=\"noopener\">Platinumlist</a> · <a href=\"https://roadbook.com/dubai/city-guide/best-coffee-shops-cafes-dubai/\" target=\"_blank\" rel=\"noopener\">Roadbook</a> · <a href=\"https://www.roasters.app\" target=\"_blank\" rel=\"noopener\">Roasters App</a> · <a href=\"https://www.sassymamadubai.com\" target=\"_blank\" rel=\"noopener\">Sassy Mama Dubai</a> · <a href=\"https://www.savoirflair.com\" target=\"_blank\" rel=\"noopener\">Savoir Flair</a> · <a href=\"https://sheerluxe.me\" target=\"_blank\" rel=\"noopener\">Sheerluxe ME</a> · <a href=\"https://thebohochica.com\" target=\"_blank\" rel=\"noopener\">The Boho Chica</a> · <a href=\"https://thegaggler.com\" target=\"_blank\" rel=\"noopener\">The Gaggler</a> · <a href=\"https://thehuntr.com/guide/the-huntrs-picks-the-most-exceptional-openings-of-2025\" target=\"_blank\" rel=\"noopener\">The Huntr</a> · <a href=\"https://www.theluxediary.com\" target=\"_blank\" rel=\"noopener\">The Luxe Diary</a> · <a href=\"https://www.thenationalnews.com\" target=\"_blank\" rel=\"noopener\">The National</a> · <a href=\"https://theneedforcoffee.com\" target=\"_blank\" rel=\"noopener\">The Need for Coffee</a> · <a href=\"https://thewanderingwhites.com\" target=\"_blank\" rel=\"noopener\">Thewanderingwhites</a> · <a href=\"https://www.timeoutdubai.com\" target=\"_blank\" rel=\"noopener\">Time Out Dubai</a> · <a href=\"https://travelsaga.com\" target=\"_blank\" rel=\"noopener\">Travel Saga</a> · <a href=\"https://www.traveltastediscover.com\" target=\"_blank\" rel=\"noopener\">Travel Taste Discover</a> · <a href=\"https://uaestories.com\" target=\"_blank\" rel=\"noopener\">UAE Stories</a> · <a href=\"https://whatson.ae\" target=\"_blank\" rel=\"noopener\">What's On</a> · <a href=\"https://wheresachi.com\" target=\"_blank\" rel=\"noopener\">Where's Achi</a> · <a href=\"https://worldofmouth.app/articles/best-cafes-in-dubai\" target=\"_blank\" rel=\"noopener\">World of Mouth</a> · <a href=\"https://trendsmena.com/?p=269731\" target=\"_blank\" rel=\"noopener\">World's 100 Best Coffee Shops 2026</a> · <a href=\"https://tbreak.com\" target=\"_blank\" rel=\"noopener\">tbreak</a>",
- "footer": "Updated 16 November 2026 from 107 cafes, 188 articles and 1,459 posts. Ratings via Wanderlog, from Google and Tripadvisor."
+ "footer": "Updated 30 November 2026 from 107 cafes, 188 articles and 1,582 posts. Ratings via Wanderlog, from Google and Tripadvisor."
 }
